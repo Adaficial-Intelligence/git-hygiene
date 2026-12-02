@@ -15,7 +15,7 @@ From this folder:
 node report.js
 ```
 
-The scan target defaults to the parent directory (one level up, e.g. `~/Documents`). Pass a different directory to override:
+The scan target defaults to the parent of this repo's own folder (e.g. `~/Documents` when the repo lives at `~/Documents/git-hygiene`) — it follows the script's location, not your current directory. Pass a different directory to override:
 
 ```bash
 node report.js /some/other/path
@@ -29,7 +29,7 @@ bash scan.sh ..
 
 ## Progress
 
-While it runs, `scan.sh` prints progress to **stderr** — one line per folder and per fetch, e.g.:
+While it runs, `scan.sh` prints progress to **stderr** — one or two lines per folder (a repo with a remote gets both `fetching...` and a `fetch ok` / `fetch FAILED` result), e.g.:
 
 ```
 Scanning /c/Users/Lenovo/Documents (14 folders)
@@ -48,7 +48,7 @@ bash scan.sh .. > scan.json
 
 ## Output
 
-`report.js` writes `git-audit.md` (in the folder you run it from) and prints a short summary to the terminal. The progress lines from `scan.sh` stream through live as it works.
+`report.js` writes `git-audit.md` (in your current working directory, which is not necessarily the scan target) and prints a short summary to the terminal. The progress lines from `scan.sh` stream through live as it works.
 
 The report contains:
 
