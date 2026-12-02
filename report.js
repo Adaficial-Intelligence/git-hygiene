@@ -53,12 +53,13 @@ function renderMarkdown(d) {
 
   L.push('## Summary');
   L.push('');
-  L.push('| Repo | Untracked | Unstaged | Staged | Branches behind |');
-  L.push('|---|---:|---:|---:|---:|');
+  L.push('| Repo | Remote | Untracked | Unstaged | Staged | Branches behind |');
+  L.push('|---|---|---:|---:|---:|---:|');
   for (const r of repos) {
     const behindBranches = r.branches.filter((b) => b.behind > 0).length;
     L.push(
       '| ' + code(r.name) +
+      ' | ' + ((r.remotes || []).length ? 'yes' : '—') +
       ' | ' + r.untracked.length +
       ' | ' + r.unstaged.length +
       ' | ' + r.staged.length +
@@ -73,6 +74,10 @@ function renderMarkdown(d) {
     L.push('### ' + code(r.name));
     L.push('');
     L.push('- **Branch:** ' + (r.currentBranch ? code(r.currentBranch) : '(detached HEAD)'));
+    const remotes = r.remotes || [];
+    L.push('- **Remote:** ' + (remotes.length
+      ? remotes.map((m) => code(m.name) + ' → ' + code(m.url)).join(', ')
+      : '— (none configured)'));
     if (!r.fetchOk) {
       L.push('- ⚠️ **Fetch failed:** ' + (r.fetchError ? esc(r.fetchError) : 'unknown error'));
     }

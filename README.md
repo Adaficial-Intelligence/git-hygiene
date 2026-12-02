@@ -52,8 +52,8 @@ bash scan.sh .. > scan.json
 
 The report contains:
 
-- a **summary table** — per repo: untracked, unstaged, staged, and number of branches behind
-- **details** — per repo: current branch, the actual file paths in each bucket, and each branch with its upstream and behind/ahead counts
+- a **summary table** — per repo: whether a remote is configured, untracked, unstaged, staged, and number of branches behind
+- **details** — per repo: current branch, configured remotes (name and URL), the actual file paths in each bucket, and each branch with its upstream and behind/ahead counts
 - a list of **folders that are not git repos**
 
 ## Notes

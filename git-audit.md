@@ -1,39 +1,41 @@
 # Git Hygiene Report
 
 - **Target:** `/c/Users/Lenovo/Documents`
-- **Generated:** 2026-12-02T18:41:27.044Z
+- **Generated:** 2026-12-02T19:27:11.931Z
 
-**19 git repos · 15 folders that are not git repos.**
+**20 git repos · 14 folders that are not git repos.**
 
 ## Summary
 
-| Repo | Untracked | Unstaged | Staged | Branches behind |
-|---|---:|---:|---:|---:|
-| `async-book-club` | 0 | 0 | 0 | 0 |
-| `brown-to-green` | 0 | 0 | 0 | 0 |
-| `crash-course` | 0 | 1 | 0 | 0 |
-| `dip-jobs-board-7862ba99` | 4 | 1 | 0 | 0 |
-| `epicure-cooc` | 0 | 0 | 0 | 0 |
-| `insta-speed-posting` | 1 | 1 | 27 | 0 |
-| `linkedin_notifications` | 0 | 0 | 0 | 0 |
-| `linkedin_notifications_mail_tracking` | 0 | 0 | 0 | 0 |
-| `my_qr_code` | 8 | 1 | 0 | 0 |
-| `obsidian-second-brain` | 0 | 0 | 0 | 1 ⚠️ |
-| `organiser-wayfinder` | 0 | 0 | 0 | 0 |
-| `pedagogical-quizzes` | 0 | 0 | 0 | 0 |
-| `punchcutter` | 1 | 0 | 0 | 1 ⚠️ |
-| `sushi-on-the-roll` | 0 | 0 | 0 | 0 |
-| `tacthub-jobs` | 0 | 0 | 0 | 0 |
-| `understand-anything` | 0 | 0 | 0 | 1 ⚠️ |
-| `venn-diagram-tool` | 0 | 0 | 0 | 0 |
-| `virtual_drums` | 0 | 0 | 0 | 0 |
-| `wayfinder` | 0 | 0 | 0 | 0 |
+| Repo | Remote | Untracked | Unstaged | Staged | Branches behind |
+|---|---|---:|---:|---:|---:|
+| `async-book-club` | yes | 0 | 0 | 0 | 0 |
+| `brown-to-green` | yes | 0 | 0 | 0 | 0 |
+| `crash-course` | yes | 0 | 0 | 0 | 0 |
+| `dip-jobs-board-7862ba99` | yes | 0 | 1 | 0 | 0 |
+| `epicure-cooc` | yes | 0 | 0 | 0 | 0 |
+| `git-hygiene` | yes | 1 | 4 | 0 | 0 |
+| `insta-speed-posting` | yes | 0 | 0 | 0 | 0 |
+| `linkedin_notifications` | yes | 0 | 0 | 0 | 0 |
+| `linkedin_notifications_mail_tracking` | yes | 0 | 0 | 0 | 0 |
+| `my_qr_code` | yes | 8 | 1 | 0 | 0 |
+| `obsidian-second-brain` | yes | 0 | 0 | 0 | 0 |
+| `organiser-wayfinder` | yes | 0 | 0 | 0 | 0 |
+| `pedagogical-quizzes` | yes | 0 | 0 | 0 | 0 |
+| `punchcutter` | yes | 1 | 0 | 0 | 1 ⚠️ |
+| `sushi-on-the-roll` | yes | 0 | 0 | 0 | 0 |
+| `tacthub-jobs` | yes | 0 | 0 | 0 | 0 |
+| `understand-anything` | yes | 0 | 0 | 0 | 0 |
+| `venn-diagram-tool` | yes | 0 | 0 | 0 | 0 |
+| `virtual_drums` | yes | 0 | 0 | 0 | 0 |
+| `wayfinder` | yes | 0 | 0 | 0 | 0 |
 
 ## Details
 
 ### `async-book-club`
 
 - **Branch:** `master`
+- **Remote:** `origin` → `https://github.com/anushalihala/async-book-club.git`
 - **Untracked (0):** —
 - **Unstaged (0):** —
 - **Staged (0):** —
@@ -43,6 +45,7 @@
 ### `brown-to-green`
 
 - **Branch:** `master`
+- **Remote:** `origin` → `https://github.com/anushalihala/brown-to-green.git`
 - **Untracked (0):** —
 - **Unstaged (0):** —
 - **Staged (0):** —
@@ -52,20 +55,24 @@
 
 ### `crash-course`
 
-- **Branch:** `master`
+- **Branch:** `backup-dump`
+- **Remote:** `origin` → `https://github.com/anushalihala/crash-course.git`
 - **Untracked (0):** —
-- **Unstaged (1):** `dist/index.html`
+- **Unstaged (0):** —
 - **Staged (0):** —
 - **Branches:**
+  - `backup-dump`: no upstream
   - `master` → `origin/master`: ahead 3
 
 ### `dip-jobs-board-7862ba99`
 
-- **Branch:** `youthboard-jobs-board`
-- **Untracked (4):** `PERMISSIONS.md`, `scripts/egress-estimate.mjs`, `scripts/egress-fieldbreakdown.mjs`, `supabase/migrations/20260908120000_add_job_board.sql`
+- **Branch:** `backup-dump`
+- **Remote:** `origin` → `https://github.com/TACT-ADMIN/dip-jobs-board-7862ba99.git`, `youthboard` → `https://github.com/TACTHUB/YouthBoard-Jobs-Board.git`
+- **Untracked (0):** —
 - **Unstaged (1):** `.env`
 - **Staged (0):** —
 - **Branches:**
+  - `backup-dump` → `origin/backup-dump`: in sync
   - `job_desc_fix`: no upstream
   - `linkedin_integration` → `origin/linkedin_integration`: in sync
   - `linkedin_integration2`: no upstream
@@ -77,6 +84,7 @@
 ### `epicure-cooc`
 
 - **Branch:** `anusha`
+- **Remote:** `hf` → `https://huggingface.co/Kaikaku/epicure-cooc`, `origin` → `https://github.com/anushalihala/epicure-cooc.git`
 - **Untracked (0):** —
 - **Unstaged (0):** —
 - **Staged (0):** —
@@ -85,18 +93,31 @@
   - `main` → `hf/main`: in sync
   - `sum_or_avg` → `origin/sum_or_avg`: in sync
 
+### `git-hygiene`
+
+- **Branch:** `master`
+- **Remote:** `origin` → `https://github.com/adalace-ai/git-hygiene.git`
+- **Untracked (1):** `git-audit-v1.md`
+- **Unstaged (4):** `README.md`, `git-audit.md`, `report.js`, `scan.sh`
+- **Staged (0):** —
+- **Branches:**
+  - `master` → `origin/master`: in sync
+
 ### `insta-speed-posting`
 
-- **Branch:** `main`
-- **Untracked (1):** `tests/test_oauth.py`
-- **Unstaged (1):** `README.md`
-- **Staged (27):** `.env.example`, `.gitignore`, `.mcp.json`, `PERMISSIONS.md`, `PLAN.md`, `README.md`, `api/__init__.py`, `api/canva_client.py`, `api/index.py`, `api/oauth.py`, `api/pipeline.py`, `api/storage.py`, `config.json`, `conftest.py`, `make_zip.py`, `process.py`, `public/app.js`, `public/index.html`, `public/styles.css`, `requirements.txt`, `server.py`, `temppermissions.json`, `tests/test_deep_find.py`, `ui/app.js`, `ui/index.html`, `ui/style.css`, `vercel.json`
+- **Branch:** `backup-dump`
+- **Remote:** `origin` → `https://github.com/Adaficial-Intelligence/insta-speed-posting.git`
+- **Untracked (0):** —
+- **Unstaged (0):** —
+- **Staged (0):** —
 - **Branches:**
+  - `backup-dump` → `origin/backup-dump`: in sync
   - `main` → `origin/main`: in sync
 
 ### `linkedin_notifications`
 
 - **Branch:** `master`
+- **Remote:** `origin` → `https://github.com/anushalihala/linkedin_notifications.git`
 - **Untracked (0):** —
 - **Unstaged (0):** —
 - **Staged (0):** —
@@ -106,6 +127,7 @@
 ### `linkedin_notifications_mail_tracking`
 
 - **Branch:** `main`
+- **Remote:** `origin` → `https://github.com/anushalihala/linkedin_notifications_mail_tracking.git`
 - **Untracked (0):** —
 - **Unstaged (0):** —
 - **Staged (0):** —
@@ -115,6 +137,7 @@
 ### `my_qr_code`
 
 - **Branch:** `master`
+- **Remote:** `origin` → `https://github.com/anushalihala/my_qr_code.git`
 - **Untracked (8):** `automation_form.png`, `automation_form_LinkedIn.png`, `being_an_inspiration___medium.png`, `concubines_and_bloodlines_qr.png`, `fear_of_first_place___medium_article.png`, `fear_of_first_place___substack_article.png`, `jotform_qr.png`, `jotform_qr_ance.png`
 - **Unstaged (1):** `index.js`
 - **Staged (0):** —
@@ -124,15 +147,17 @@
 ### `obsidian-second-brain`
 
 - **Branch:** `main`
+- **Remote:** `origin` → `https://github.com/eugeniughelbur/obsidian-second-brain.git`
 - **Untracked (0):** —
 - **Unstaged (0):** —
 - **Staged (0):** —
 - **Branches:**
-  - `main` → `origin/main`: behind 312 ⚠️
+  - `main` → `origin/main`: in sync
 
 ### `organiser-wayfinder`
 
 - **Branch:** `organiser-master`
+- **Remote:** `origin` → `https://github.com/Adaficial-Intelligence/organiser-wayfinder.git`, `upstream` → `https://github.com/anushalihala/wayfinder.git`
 - **Untracked (0):** —
 - **Unstaged (0):** —
 - **Staged (0):** —
@@ -144,6 +169,7 @@
 ### `pedagogical-quizzes`
 
 - **Branch:** `master`
+- **Remote:** `origin` → `https://github.com/anushalihala/pedagogical-quizzes.git`
 - **Untracked (0):** —
 - **Unstaged (0):** —
 - **Staged (0):** —
@@ -153,6 +179,7 @@
 ### `punchcutter`
 
 - **Branch:** `main`
+- **Remote:** `origin` → `https://github.com/byrishi/punchcutter`
 - **Untracked (1):** `uv.lock`
 - **Unstaged (0):** —
 - **Staged (0):** —
@@ -161,7 +188,8 @@
 
 ### `sushi-on-the-roll`
 
-- **Branch:** `master`
+- **Branch:** `gh-pages`
+- **Remote:** `origin` → `https://github.com/anushalihala/sushi-on-the-roll.git`
 - **Untracked (0):** —
 - **Unstaged (0):** —
 - **Staged (0):** —
@@ -172,6 +200,7 @@
 ### `tacthub-jobs`
 
 - **Branch:** `main`
+- **Remote:** `origin` → `https://github.com/TACTHUB/tacthub-jobs.git`
 - **Untracked (0):** —
 - **Unstaged (0):** —
 - **Staged (0):** —
@@ -182,15 +211,17 @@
 ### `understand-anything`
 
 - **Branch:** `main`
+- **Remote:** `origin` → `https://github.com/Egonex-AI/Understand-Anything.git`
 - **Untracked (0):** —
 - **Unstaged (0):** —
 - **Staged (0):** —
 - **Branches:**
-  - `main` → `origin/main`: behind 858 ⚠️
+  - `main` → `origin/main`: in sync
 
 ### `venn-diagram-tool`
 
 - **Branch:** `main`
+- **Remote:** `origin` → `https://github.com/adalace-ai/venn-diagram-tool.git`
 - **Untracked (0):** —
 - **Unstaged (0):** —
 - **Staged (0):** —
@@ -200,6 +231,7 @@
 ### `virtual_drums`
 
 - **Branch:** `master`
+- **Remote:** `origin` → `https://github.com/anushalihala/virtual_drums.git`
 - **Untracked (0):** —
 - **Unstaged (0):** —
 - **Staged (0):** —
@@ -209,6 +241,7 @@
 ### `wayfinder`
 
 - **Branch:** `master`
+- **Remote:** `origin` → `https://github.com/anushalihala/wayfinder.git`
 - **Untracked (0):** —
 - **Unstaged (0):** —
 - **Staged (0):** —
@@ -230,7 +263,6 @@
 - `Codex`
 - `Custom Office Templates`
 - `ExportBlock-c394993c-5c98-4f8b-be27-d03ab6db38da-Part-1`
-- `git-hygiene`
 - `kaikaku-embeddings`
 - `life_game`
 - `My Digital Editions`

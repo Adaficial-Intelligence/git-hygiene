@@ -4,8 +4,8 @@
 #
 # Progress is written to stderr; the JSON document is written to stdout:
 #   { "target": "...", "repos": [ ... ], "nonRepos": [ "..." ] }
-# Each repo has name, path, currentBranch, fetchOk, fetchError, and the arrays
-# untracked / unstaged / staged plus a branches array of
+# Each repo has name, path, currentBranch, fetchOk, fetchError, remotes and the
+# arrays untracked / unstaged / staged plus a branches array of
 # { name, upstream, behind, ahead } (behind/ahead are null when no upstream).
 set -u
 
@@ -49,8 +49,18 @@ scan_repo() {
   local d="$1" i="$2" total="$3"
   local -a untracked unstaged staged branches_json
   local fetch_ok="true" fetch_err="" current branch upstream behind ahead counts name_e upstream_e
-  local first=1 b name
+  local first=1 b name remotes_json="" first_remote=1 remote url
   name="$(basename "$d")"
+
+  # Remotes configured on this repo, so the report can state explicitly
+  # whether one exists (a repo can have a remote and still no tracking branches).
+  while IFS= read -r remote; do
+    [ -z "$remote" ] && continue
+    url="$(git -C "$d" remote get-url "$remote" 2>/dev/null)"
+    [ "$first_remote" -eq 1 ] || remotes_json+=","
+    first_remote=0
+    remotes_json+="{\"name\":\"$(json_escape "$remote")\",\"url\":\"$(json_escape "$url")\"}"
+  done < <(git -C "$d" remote 2>/dev/null)
 
   # Accurate data: fetch first, unless the repo has no remote at all.
   if git -C "$d" remote 2>/dev/null | grep -q .; then
@@ -108,6 +118,7 @@ scan_repo() {
   else
     printf '"fetchError":null,'
   fi
+  printf '"remotes":[%s],' "$remotes_json"
   printf '"untracked":'; json_str_array untracked; printf ','
   printf '"unstaged":';  json_str_array unstaged;  printf ','
   printf '"staged":';    json_str_array staged;    printf ','
